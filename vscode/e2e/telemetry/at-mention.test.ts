@@ -3,7 +3,7 @@ import { MITM_AUTH_TOKEN_PLACEHOLDER } from '../utils/vscody/constants'
 import { expect } from '../utils/vscody/uix'
 import { modifySettings } from '../utils/vscody/uix/workspace'
 
-test.skip('cody.at-mention', () => {
+test.describe('cody.at-mention', () => {
     test.use({
         templateWorkspaceDir: 'test/fixtures/legacy-polyglot-template',
     })
