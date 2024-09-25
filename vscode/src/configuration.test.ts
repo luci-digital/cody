@@ -111,6 +111,14 @@ describe('getConfiguration', () => {
                         return 123
                     case 'cody.dev.models':
                         return [{ model: 'm', provider: 'p' }] satisfies ChatModelProviderConfig[]
+                    case 'cody.proxy.host':
+                        return undefined
+                    case 'cody.proxy.port':
+                        return undefined
+                    case 'cody.proxy.path':
+                        return undefined
+                    case 'cody.proxy.cacert':
+                        return undefined
                     default:
                         throw new Error(`unexpected key: ${key}`)
                 }
